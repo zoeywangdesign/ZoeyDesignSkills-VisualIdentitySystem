@@ -1,6 +1,6 @@
-# SMB Visual Identity Handbook Template
+# Visual Identity Handbook Template
 
-> Purpose: This template helps brand designers, freelancers, studios, and small-to-mid-sized brand teams quickly build an **executable, deliverable, and scalable** visual identity handbook.  
+> Purpose: This template helps brand designers, freelancers, studios, and brand teams quickly build an **executable, deliverable, and scalable** visual identity handbook.  
 > How to use: Keep, remove, or rewrite sections based on project scope. For lightweight projects, complete the essential chapters first.
 
 ---

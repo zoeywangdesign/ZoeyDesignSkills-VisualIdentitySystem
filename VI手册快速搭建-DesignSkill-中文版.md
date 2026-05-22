@@ -1,13 +1,13 @@
-# 中小品牌 VI 手册快速搭建 Design Skill
+# 企业 VI 手册快速搭建 Design Skill
 
 ## Skill 名称
-中小品牌 VI 手册快速搭建
+企业 VI 手册快速搭建
 
 ## Skill 类型
 Brand Design / Visual Identity / Guidelines System Design
 
 ## 一句话定义
-基于品牌基础、核心识别、表达语言与应用模板四层结构，在有限预算和时间内，为中小品牌快速搭建一套可执行、可协作、可扩展的 VI / Brand Guidelines 手册。
+基于品牌基础、核心识别、表达语言与应用模板四层结构，在有限预算和时间内，为企业品牌快速搭建一套可执行、可协作、可扩展的 VI / Brand Guidelines 手册。
 
 ---
 
@@ -16,7 +16,7 @@ Brand Design / Visual Identity / Guidelines System Design
 本 Skill 适用于以下情境：
 
 - 初创品牌从 0 到 1 建立视觉识别体系
-- 中小企业需要快速整理已有视觉资产
+- 各类企业需要快速整理已有视觉资产
 - 独立设计师或小型工作室为客户交付轻量品牌手册
 - 科技、内容、咨询、教育、消费类品牌需要统一对内对外视觉表达
 - 品牌已拥有 logo，但缺乏系统的颜色、字体、图像和应用规则
@@ -57,7 +57,7 @@ Brand Design / Visual Identity / Guidelines System Design
 ### 原则 4：规范比展示更重要
 Brand Guidelines 的本质不是作品集，而是降低执行错误率。
 
-### 原则 5：中小品牌优先做“最小可用系统”
+### 原则 5：企业品牌优先做“最小可用系统”
 不要一开始追求面面俱到。  
 应先搭建能够支持高频场景的 80 分体系，再逐步扩展。
 
@@ -196,7 +196,7 @@ Brand Guidelines 的本质不是作品集，而是降低执行错误率。
 - 错误配色示例
 
 ### 最佳实践
-中小品牌建议先做：
+企业品牌建议先做：
 - 1–2 个主色
 - 1–2 个辅助色
 - 2–3 个中性色
@@ -554,7 +554,7 @@ Brand Guidelines 的本质不是作品集，而是降低执行错误率。
 
 ## 12. 结语
 
-一份优秀的中小品牌 VI 手册，不是“大而全”，而是：
+一份优秀的企业品牌 VI 手册，不是“大而全”，而是：
 
 - 结构清晰
 - 规则明确
@@ -573,4 +573,4 @@ Brand Guidelines 的本质不是作品集，而是降低执行错误率。
 - Iconography、Photography、AI Image Rules 作为表达语言层
 - Avatar、App Icon、模板应用作为数字品牌场景延展
 
-该 Skill 已抽象为适合中小品牌快速复用的通用方法论。
+该 Skill 已抽象为适合企业品牌快速复用的通用方法论。

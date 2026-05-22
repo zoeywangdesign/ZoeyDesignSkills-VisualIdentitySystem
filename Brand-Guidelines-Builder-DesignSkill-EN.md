@@ -1,13 +1,13 @@
-# SMB Brand Guidelines Builder Design Skill
+# Brand Guidelines Builder Design Skill
 
 ## Skill Name
-SMB Brand Guidelines Builder
+Brand Guidelines Builder
 
 ## Skill Type
 Brand Design / Visual Identity / Guidelines System Design
 
 ## One-Sentence Definition
-A practical method for building an executable, collaborative, and scalable brand identity handbook for small and mid-sized brands, using a four-layer structure: brand foundation, core identity, expression language, and application templates.
+A practical method for building an executable, collaborative, and scalable brand identity handbook for brands of all sizes, using a four-layer structure: brand foundation, core identity, expression language, and application templates.
 
 ---
 
@@ -16,7 +16,7 @@ A practical method for building an executable, collaborative, and scalable brand
 This skill is designed for situations such as:
 
 - A startup building its visual identity system from scratch
-- A small or mid-sized company organizing existing visual assets into a usable brand handbook
+- A company organizing existing visual assets into a usable brand handbook
 - Freelance designers or small studios delivering lightweight brand guidelines to clients
 - Tech, content, consulting, education, and consumer brands seeking visual consistency
 - Brands that already have a logo but lack rules for color, typography, imagery, and application
@@ -59,7 +59,7 @@ Each section should clearly explain:
 Brand guidelines are not a portfolio.  
 Their primary function is to reduce execution mistakes.
 
-### Principle 5: For SMBs, Build the Minimum Viable System First
+### Principle 5: Build the Minimum Viable System First
 Do not aim for a massive handbook from day one.  
 Start with the 80% system that supports the most frequent use cases, then expand.
 
@@ -198,7 +198,7 @@ To transform brand color from “a few nice colors” into a structured system w
 - Incorrect usage examples
 
 ### Best Practice
-For SMBs, start with:
+A practical starting point is:
 - 1–2 primary colors
 - 1–2 secondary colors
 - 2–3 neutrals
@@ -556,7 +556,7 @@ At minimum, provide one of the following sets.
 
 ## 12. Closing Note
 
-A strong SMB brand guideline is not necessarily large or exhaustive.  
+A strong brand guideline is not necessarily large or exhaustive.  
 It should be:
 
 - Clear in structure
@@ -576,4 +576,4 @@ This skill is abstracted from mature brand handbook logic commonly found in stro
 - iconography, photography, and AI image rules as expression language
 - avatar, app icon, and templates as digital extensions
 
-It has been rewritten into a reusable method specifically suited for small and mid-sized brands.
+It has been rewritten into a reusable method specifically suited for brands of all sizes.

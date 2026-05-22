@@ -1,284 +1,221 @@
-# ZoeyDesignSkills – Visual Identity System
+# ZoeyDesignSkills · Visual Identity System
 
-## 文件夹说明
-这个文件夹用于沉淀 **品牌视觉识别系统（Visual Identity System）相关的设计技能文档**，服务于品牌设计师、独立设计师、工作室、以及中小品牌团队。
+<p align="center">
+  <b>A reusable design skill library for building enterprise brand guidelines, visual identity systems, and scalable brand documentation.</b>
+</p>
 
-这里的内容不是单纯的“案例展示”，而是可被重复调用、可迁移、可扩展的 **design skills / design methods / reusable frameworks**。
-
----
-
-## 当前文件结构
-
-### 1. `中小品牌VI手册快速搭建-DesignSkill-中文版.md`
-中文版 design skill 文档。  
-用于指导中文语境下的品牌设计师，快速搭建一套适用于中小品牌的 VI / Brand Guidelines 手册。
-
-**适合：**
-- 中文品牌项目
-- 国内客户提案与交付
-- 团队内部方法培训
-- 品牌规范项目启动阶段
+<p align="center">
+  <img alt="GitHub-ready" src="https://img.shields.io/badge/GitHub-Ready%20Markdown-111827?style=flat-square">
+  <img alt="Design Skills" src="https://img.shields.io/badge/Focus-Brand%20Guidelines-2563eb?style=flat-square">
+  <img alt="Language" src="https://img.shields.io/badge/Language-CN%20%7C%20EN-059669?style=flat-square">
+  <img alt="Status" src="https://img.shields.io/badge/Status-Active-7c3aed?style=flat-square">
+</p>
 
 ---
 
-### 2. `SMB-Brand-Guidelines-Builder-DesignSkill-EN.md`
-English version of the same design skill.  
-It is intended for English-speaking teams, bilingual projects, or international brand documentation.
+## ✨ What is this repository?
 
-**Suitable for:**
-- English-speaking collaborators
-- International or bilingual brand projects
-- Cross-border design workflow
-- Documentation for global teams
+This repository is a **design skill library for visual identity systems**.  
+It focuses on turning brand strategy into **clear, reusable, and executable brand guideline methods**, templates, and documentation structures.
 
----
+It is built for:
+- brand designers
+- freelance designers
+- design studios
+- in-house brand teams
+- cross-functional teams working on brand consistency
 
-### 3. `MedgeAI-Brand-Guidelines.pdf`
-原始参考品牌手册。  
-本文件作为结构提炼与方法抽象的来源样本之一，用于观察成熟品牌手册的章节逻辑、内容层级与规范写法。
-
-**用途：**
-- 作为参考案例
-- 对照 skill 文档进行反向学习
-- 支持后续继续拆解和扩展更多 design skills
-
----
-
-## 这个文件夹的定位
-
-该目录主要沉淀以下类型内容：
-
-- 品牌规范设计方法
-- VI 手册搭建框架
-- 品牌视觉策略到执行的转译方法
-- 品牌系统交付模板
-- 跨语言品牌设计文档
-- 面向中小品牌的轻量品牌系统方法论
-
-你可以把这里理解为一个：
-> **“品牌视觉系统设计技能库”**
+Instead of collecting visual references only, this repo organizes **reusable design skills** that help teams build:
+- brand foundations
+- logo systems
+- color systems
+- typography systems
+- image and photography rules
+- application templates
+- asset delivery structures
 
 ---
 
-## 当前核心 Skill 介绍
+## 🧭 Repository Structure
 
-## Skill 名称
-**中小品牌 VI 手册快速搭建 / SMB Brand Guidelines Builder**
+| File | Type | Description |
+|---|---|---|
+| `VI手册快速搭建-DesignSkill-中文版.md` | Design Skill | 中文版企业品牌 VI 手册搭建方法文档 |
+| `Brand-Guidelines-Builder-DesignSkill-EN.md` | Design Skill | English version of the brand guidelines building method |
+| `VI手册模板-中文版.md` | Template | 中文版可直接套用的 VI 手册模板 |
+| `VI-Handbook-Template-EN.md` | Template | English editable handbook template |
+| `MedgeAI-Brand-Guidelines.pdf` | Reference | Reference sample used for structural analysis and abstraction |
 
-### Skill 目标
-帮助设计师在有限时间、预算和资源条件下，快速搭建一套：
-- 可交付
-- 可执行
-- 可协作
-- 可扩展
-
-的品牌视觉识别手册。
-
-### Skill 核心思路
-该 skill 采用四层结构：
-
-1. **Brand Foundation / 品牌基础**
-2. **Core Identity / 核心识别**
-3. **Expression Language / 表达语言**
-4. **Applications / 应用模板**
-
-### Skill 主要输出
-- 品牌基础定义
-- Logo System
-- Color System
-- Typography
-- Graphic / Icon Style
-- Photography / Image Style
-- AI Image Rules
-- 高频应用模板
-- Dos & Don’ts
-- Asset Delivery Checklist
+> This repo contains both **methods** and **working templates**, so it can support strategy, execution, and delivery at the same time.
 
 ---
 
-## 推荐使用方式
+## 🧱 Core Capability
 
-### 用法 1：作为项目启动模板
-当你接到一个新的品牌项目时，可先阅读此 skill 文档，快速建立项目结构，避免从空白开始。
+```mermaid
+flowchart TD
+    A[Brand Foundation] --> B[Core Identity]
+    B --> C[Expression Language]
+    C --> D[Applications]
+    D --> E[Asset Delivery]
 
-**建议流程：**
-1. 先读中文版或英文版 skill
-2. 根据品牌实际情况删减章节
-3. 先确定品牌基础与核心识别
-4. 再延展到应用模板
-5. 最后补充错误示例与资产交付清单
+    A1[Mission / Vision / Values] --> A
+    B1[Logo / Color / Typography] --> B
+    C1[Graphics / Iconography / Photography / AI Image Rules] --> C
+    D1[Social / Website / PPT / Report / App Icon] --> D
+    E1[Files / Templates / Checklists / Governance] --> E
+```
 
----
+This repository follows a practical visual system workflow:
 
-### 用法 2：作为提案前的内部梳理工具
-在对客户提案前，可使用 skill 文档做内部对齐，明确：
-
-- 这次项目做“最小可用版”还是“标准版”
-- 哪些章节必须有
-- 哪些内容可以后续补充
-- 客户是否已有视觉资产可复用
-
----
-
-### 用法 3：作为团队培训材料
-如果团队中有初级设计师、运营设计师或跨职能协作者，这份 skill 可以作为基础培训材料，帮助他们理解：
-
-- 品牌手册为什么这么分章节
-- 每章到底要解决什么问题
-- 如何从品牌语言转成视觉规范
-- 为什么错误示例很重要
+1. **Define the brand foundation**  
+2. **Build the core identity system**  
+3. **Develop the expression language**  
+4. **Extend into real applications**  
+5. **Package deliverables for reuse**
 
 ---
 
-### 用法 4：作为交付模板母版
-后续可以基于这份 skill 再衍生出：
-- 品牌手册目录模板
-- 品牌访谈问卷模板
-- 交付清单模板
-- 客户需求采集模板
-- 品牌视觉审核 checklist
+## 📦 What you can get from this repo
+
+### 1. Reusable Design Skills
+Structured methods for building brand guideline systems from concept to execution.
+
+### 2. Ready-to-use Templates
+Markdown-based handbook templates that can be adapted into PDF, Figma, Slides, or Notion workflows.
+
+### 3. Delivery Logic
+Practical structure for what should be included in a real visual identity handbook.
+
+### 4. Cross-language Documentation
+Chinese and English versions help support bilingual or international brand projects.
 
 ---
 
-## 建议工作流
+## 🎯 Best Use Cases
 
-### Step 1：先读 Skill，再看案例
-先阅读：
-- `中小品牌VI手册快速搭建-DesignSkill-中文版.md`
-或
-- `SMB-Brand-Guidelines-Builder-DesignSkill-EN.md`
+This repository is especially useful when you need to:
 
-再回看：
-- `MedgeAI-Brand-Guidelines.pdf`
-
-这样会更容易理解：
-- 哪些内容是品牌专属表达
-- 哪些内容是通用结构方法
+- start a new brand guideline project quickly
+- standardize an existing identity system
+- align internal teams before design execution
+- build a documentation layer for brand delivery
+- create a repeatable brand design process inside a studio or company
 
 ---
 
-### Step 2：根据项目体量决定交付级别
-建议分三档：
-- **Level 1：最小可用版**
-- **Level 2：标准版**
-- **Level 3：扩展版**
+## 🚀 Quick Start
 
-对于多数中小品牌，优先采用 **Level 1 或 Level 2**。
+### Option A — Start from the method
+If you want to understand the logic first:
 
----
+1. Read `VI手册快速搭建-DesignSkill-中文版.md`  
+   or `Brand-Guidelines-Builder-DesignSkill-EN.md`
+2. Understand the chapter logic and workflow
+3. Apply the structure to your own brand project
 
-### Step 3：优先完成 4 大核心系统
-先完成：
-1. Logo
-2. Color
-3. Typography
-4. Image Style
+### Option B — Start from the template
+If you want to begin writing immediately:
 
-如果这四个模块清晰，品牌视觉就已经具备基本一致性。
+1. Open `VI手册模板-中文版.md`  
+   or `VI-Handbook-Template-EN.md`
+2. Replace placeholders with your project content
+3. Remove chapters that are not needed
+4. Expand into applications and delivery assets
 
----
+### Option C — Start from the reference sample
+If you want to reverse-engineer a mature case:
 
-### Step 4：把章节写成“规则”而不是“展示”
-判断标准不是“好不好看”，而是：
-- 别人能不能照着做
-- 不同团队能不能执行一致
-- 客户后续能不能自己维护
-
----
-
-### Step 5：沉淀为模板资产
-当一个 skill 被验证有效后，建议继续沉淀为以下资产：
-- Markdown 模板
-- Figma 目录模板
-- PPT/Keynote 手册结构模板
-- 客户问卷
-- 交付 checklist
+1. Review `MedgeAI-Brand-Guidelines.pdf`
+2. Compare it with the design skill docs
+3. Identify which parts are brand-specific and which parts are reusable structure
 
 ---
 
-## 推荐阅读顺序
+## 🛠 Suggested Workflow
 
-### 如果你是中文品牌设计师
-优先阅读：
-1. `中小品牌VI手册快速搭建-DesignSkill-中文版.md`
-2. `MedgeAI-Brand-Guidelines.pdf`
+```mermaid
+flowchart LR
+    A[Collect Brand Inputs] --> B[Define Keywords]
+    B --> C[Build Logo / Color / Type]
+    C --> D[Add Image & Graphic Rules]
+    D --> E[Create Applications]
+    E --> F[Prepare Asset Delivery]
+```
 
-### If you are working in English or bilingual projects
-Read in this order:
-1. `SMB-Brand-Guidelines-Builder-DesignSkill-EN.md`
-2. `MedgeAI-Brand-Guidelines.pdf`
+### Step 1 — Collect brand inputs
+Gather brand positioning, audience, differentiators, existing assets, and use cases.
 
----
+### Step 2 — Define visual keywords
+Translate abstract brand values into design language.
 
-## 适用对象
+### Step 3 — Build the core identity
+Start with logo, color, and typography.
 
-本目录内容主要适用于：
+### Step 4 — Add expression rules
+Define graphics, iconography, photography, and AI image rules.
 
-- 品牌设计师
-- 独立设计师
-- 小型设计工作室
-- 初创品牌创意负责人
-- 市场 / 品牌 / 运营团队
-- 需要建立可复用品牌方法的设计团队
+### Step 5 — Create application templates
+Focus on high-frequency touchpoints like social, website, decks, and reports.
 
----
-
-## 后续建议扩展内容
-
-建议未来继续在这个文件夹中增加：
-
-### 可新增 Skill
-- 品牌访谈与信息采集 Skill
-- Logo System 交付 Skill
-- 色彩系统搭建 Skill
-- 字体系统搭建 Skill
-- 品牌图像与 AI 生成规范 Skill
-- 品牌模板系统搭建 Skill
-
-### 可新增模板
-- VI 手册目录模板
-- 客户品牌访谈问卷
-- 资产交付清单模板
-- 品牌审核 checklist
-- PPT / Figma 品牌规范模板
+### Step 6 — Deliver reusable assets
+Package templates, file assets, and usage logic for future teams.
 
 ---
 
-## 文件命名建议
+## 📚 Recommended Reading Order
 
-为了方便后续扩展，建议采用以下命名方式：
+### 中文使用者
+1. `VI手册快速搭建-DesignSkill-中文版.md`
+2. `VI手册模板-中文版.md`
+3. `MedgeAI-Brand-Guidelines.pdf`
 
-### 中文
-`主题-类型-语言.md`
-
-例如：
-- `中小品牌VI手册快速搭建-DesignSkill-中文版.md`
-
-### 英文
-`Topic-Type-Language.md`
-
-例如：
-- `SMB-Brand-Guidelines-Builder-DesignSkill-EN.md`
-
-这样有利于后续继续加入更多 skills、templates、checklists、briefs。
+### English / bilingual users
+1. `Brand-Guidelines-Builder-DesignSkill-EN.md`
+2. `VI-Handbook-Template-EN.md`
+3. `MedgeAI-Brand-Guidelines.pdf`
 
 ---
 
-## 维护建议
+## 👥 Who is this for?
 
-建议每次新增文档时，同时更新本 README，至少补充：
-
-- 文件名
-- 文件用途
-- 适用场景
-- 推荐阅读顺序
-- 与其他文件的关系
-
-这样这个目录会逐渐成为一个真正可持续复用的 **品牌视觉设计技能库**。
+- Brand Designers
+- Freelance Designers
+- Design Studios
+- In-house Brand Teams
+- Creative Strategists
+- Marketing and Communication Teams
+- Teams building internal brand systems
 
 ---
 
-## 一句话总结
-这个文件夹不是“品牌案例收藏夹”，而是一个：
+## 🧩 Future Expansion
 
-> **面向中小品牌视觉系统建设的可复用 Design Skill Library**
+This repository can be expanded with:
+
+- brand discovery interview templates
+- logo system delivery checklists
+- color system building guides
+- typography decision frameworks
+- photography / AI image review guides
+- PPT / Figma / Keynote handbook starter files
+- asset delivery checklist templates
+
+---
+
+## 💡 Philosophy
+
+A strong brand guideline is not just a presentation deck.  
+It is a **working system** that helps a brand stay consistent across people, channels, and time.
+
+This repository is built to support that goal through:
+- reusable methods
+- structured templates
+- practical delivery logic
+- documentation that scales
+
+---
+
+## 📌 Repository Summary
+
+> A GitHub-ready design skill library for building visual identity systems, brand guideline methods, and reusable brand documentation across enterprise teams.
